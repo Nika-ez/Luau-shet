@@ -1,2 +1,2 @@
 # Luau-shet
-Roblox Studio Luau scripts and shared ModuleScripts
+Roblox Studio Luau scripts and shared Roblox loadstrings
