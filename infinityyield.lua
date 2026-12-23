@@ -1,3 +1,4 @@
+-- ALL CREDITS GO TO INFINITY YIELD FOR CREATING THIS SCRIPT ITS JUST A COPY IF THE REAL ONE GOES DOWN
 if IY_LOADED and not _G.IY_DEBUG then
 	-- error("Infinite Yield is already running!", 0)
 	return
